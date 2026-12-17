@@ -1,9 +1,9 @@
 import os
 
 TEXT = (
-    "Formula: \"Saw [specific detail], [Name] — [peer] cut [pain] by [number] "
+    "Formula: \"Saw [recent change], [Name] — [peer] cut [metric] by [number] "
     "in [timeframe]. Worth a 2-min look?\" Example: \"Saw your new Austin warehouse, "
-    "Dana — BoltMart cut late shipments 31% in 6 weeks. Worth a 2-min look?\""
+    "Dana — BoltMart cut late shipments by 31% in 6 weeks. Worth a 2-min look?\""
 )
 
 
